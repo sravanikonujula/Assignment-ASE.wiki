@@ -10,12 +10,12 @@ They are five types of behavioral diagrams
 * state chart diagram
 * Activity diagram
 
-**ChatApplication Class Diagram:**
+** 1) ChatApplication Class Diagram:**
 
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment1/Documentation/ChatApplication.PNG]]
 
-Screenshots of milestones and issues
+** 2)Screenshots of milestones and issues: **
 
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment1/Documentation/iteration..%231.PNG]]
