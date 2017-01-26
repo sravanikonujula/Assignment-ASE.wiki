@@ -15,7 +15,7 @@ They are five types of behavioral diagrams
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment1/Documentation/ChatApplication.PNG]]
 
-Screenshots of milestones and is
+Screenshots of milestones and issues
 
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment1/Documentation/iteration..%231.PNG]]
