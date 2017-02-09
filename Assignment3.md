@@ -21,49 +21,51 @@ Below are the screenshots which describe about the given Questions:
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/login%20using%20FB.PNG]]
 
 #### 3. Login page with credentials
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/login%20with%20details.PNG]]
 
 #### 4. Login page with invalid credentials
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/login%20incorrect%20details.PNG]]
 
 ### Mash Up  
     After successful login page is navigated to mash page with list of mash up techniques that are developed using different knowledge services and web services. A brief description and Button of that particular techniques is provided while clicking on that again it will direct and provide output.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Mashup%20page.PNG]]
  
 #### Text-to-speech
 
 ##### 1.Before playing
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Text%20to%20speech%20screen.PNG]]
 
 ##### 2.After entering text
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/T2S%20Mashup.PNG]]
 
 #### Face detection
 ##### 1.Before entering image URL
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Facedetection%20screen.PNG]]
 
 ##### 2.After entering image URL
 Example #1
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/facedetection1.PNG]]
 example #2
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/facedetection2.PNG]]
 
 #### Validation with Jslint
-[[]]
-[[]]
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/jslint%40fb.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Jslint%40t2s.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/jslint%40Facedetection.PNG]]
 
 ### Screen shots of Wire Frames
 1.Login page
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20Login.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/wireframe%20login1.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20login2.PNG]]
 
 2.Mashup page
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/wireframe%20mashup.PNG]]
 
 3.Text to speech
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20T2S.PNG]]
 
 4. Face detection
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20Face%20detection.PNG]]
 
 
