@@ -50,14 +50,18 @@ example #2
 
 #### Validation with Jslint
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/jslint%40fb.PNG]]
+
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Jslint%40t2s.PNG]]
+
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/jslint%40Facedetection.PNG]]
 
 ### Screen shots of Wire Frames
 1.Login page
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20Login.PNG]]
+
 1.1 Login without details
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/wireframe%20login1.PNG]]
+
 1.2 Login with details
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20login2.PNG]]
 
