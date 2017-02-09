@@ -56,7 +56,9 @@ example #2
 ### Screen shots of Wire Frames
 1.Login page
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20Login.PNG]]
+1.1 Login without details
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/wireframe%20login1.PNG]]
+1.2 Login with details
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20login2.PNG]]
 
 2.Mashup page
