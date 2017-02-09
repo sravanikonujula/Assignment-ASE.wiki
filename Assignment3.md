@@ -18,7 +18,7 @@ Below are the screenshots which describe about the given Questions:
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/login%20page.PNG]]
 
 #### 2. Login page with Facebook
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/login%20using%20FB.PNG]]
 
 #### 3. Login page with credentials
 [[]]
