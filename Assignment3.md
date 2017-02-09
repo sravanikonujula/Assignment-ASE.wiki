@@ -11,11 +11,59 @@ Questions:
 
 Below are the screenshots which describe about the given Questions:
 
-### Login pages
+### Login page
+    With this login page u can login in 2 ways. One of them is directly giving login credentials and other is by integrating it with social media like Facebook.
 
 #### 1. Login Page
 [[]]
 
-#### 2. Login page with facebook
+#### 2. Login page with Facebook
 [[]]
+
+#### 3. Login page with credentials
+[[]]
+
+#### 4. Login page with invalid credentials
+[[]]
+
+### Mash Up  
+    After successful login page is navigated to mash page with list of mash up techniques that are developed using different knowledge services and web services. A brief description and Button of that particular techniques is provided while clicking on that again it will direct and provide output.
+[[]]
+ 
+#### Text-to-speech
+
+##### 1.Before playing
+[[]]
+
+##### 2.After entering text
+[[]]
+
+#### Face detection
+##### 1.Before entering image URL
+[[]]
+
+##### 2.After entering image URL
+Example #1
+[[]]
+example #2
+[[]]
+
+#### Validation with Jslint
+[[]]
+[[]]
+[[]]
+
+### Screen shots of Wire Frames
+1.Login page
+[[]]
+
+2.Mashup page
+[[]]
+
+3.Text to speech
+[[]]
+
+4. Face detection
+[[]]
+
 
