@@ -62,10 +62,10 @@ example #2
 2.Mashup page
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/wireframe%20mashup.PNG]]
 
-3.Text to speech
+2.1.Text to speech
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20T2S.PNG]]
 
-4. Face detection
+2.2.Face detection
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment3/Documentation/Wireframe%20Face%20detection.PNG]]
 
 
