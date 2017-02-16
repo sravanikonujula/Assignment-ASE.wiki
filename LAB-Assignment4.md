@@ -7,7 +7,7 @@
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment4/Documentation/Screenshot_1487212712.png]]
 
 ### Login page with valid credentials
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment4/Documentation/Screenshot_1487201489.png]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment4/Documentation/Screenshot_1487212675.png]]
 
 ### Register Page
 
