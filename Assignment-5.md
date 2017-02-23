@@ -8,3 +8,10 @@
 
 [[]]
 
+#### 2) Image uploaded using camera
+
+[[]]
+
+#### 3) After signing it navigates to map with custom marker at current location
+[[]]
+
