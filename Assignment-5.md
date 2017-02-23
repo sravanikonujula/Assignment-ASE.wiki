@@ -6,10 +6,10 @@
 
 ##### 1) User profile with First name, Last name, Image, Address etc.
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment5/Documentation/Registration%20Page.png]]
+[[]]
 
  ##### After filling the details and signing it directs to current location
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment5/Documentation/Regpage1.png]]
+[[]]
 
 
 #### 2) Image uploaded using camera
