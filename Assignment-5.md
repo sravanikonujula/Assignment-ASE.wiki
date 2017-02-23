@@ -8,7 +8,7 @@
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment5/Documentation/Registration%20Page.png]]
 
- #####with details
+ ##### After filling the details and signing it directs to current location
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment5/Documentation/Regpage1.png]]
 
 
