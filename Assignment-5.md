@@ -6,10 +6,10 @@
 
 ##### 1) User profile with First name, Last name, Image, Address etc.
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment5/Documentation/R1.jpeg]]
 
  ##### After filling the details and signing it directs to current location
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment5/Documentation/R2.jpeg]]
 
 
 #### 2) Image uploaded using camera
