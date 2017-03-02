@@ -1,7 +1,9 @@
 ### Name: Sravani Konujula
 ### Class Id: 46
 
-2) Create an innovative application and deploy it on smart watch emulator. 
+##Task 2:
+
+###Create an innovative application and deploy it on smart watch emulator. 
 
 The Emulator of Smart Watch
 
