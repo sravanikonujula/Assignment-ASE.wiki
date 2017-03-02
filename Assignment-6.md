@@ -4,7 +4,7 @@
 ##Task 1:
 ###Cardboard App: 360 Video Viewer with additional features.
 
-a) Spatial Audio
+###a) Spatial Audio
 
 The term spatial is connected especially with electracoustic music to denote the projection and localization of sound sources in physical or virtual space or sound's spatial movement in space.
 [[]]
@@ -21,7 +21,7 @@ The term spatial is connected especially with electracoustic music to denote the
 
 [[]]
 
-b) Treasure Hunt
+###b) Treasure Hunt
 
 The term Treasure Hunt is a game in which players search for hidden objects.
 
