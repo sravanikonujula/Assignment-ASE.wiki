@@ -2,6 +2,17 @@
 ### Class Id: 46
 
 ##Task 1:
+###Cardboard App: 360 Video Viewer with Spatial Audio.
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
+
 
 ##Task 2:
 
