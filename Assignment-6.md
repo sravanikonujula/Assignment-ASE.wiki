@@ -31,7 +31,7 @@ The term Treasure Hunt is a game in which players search for hidden objects.
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/T1.png]]
 
-[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/T2.png]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/T2.png]]
 
 
 ##Task 2:
