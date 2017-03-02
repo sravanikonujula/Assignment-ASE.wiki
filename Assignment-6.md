@@ -3,6 +3,12 @@
 
 ##Task 1:
 ###Cardboard App: 360 Video Viewer with Spatial Audio.
+
+The term spatialisation is connected especially with electracoustic music to denote the projection and localization of sound sources in physical or virtual space or sound's spatial movement in space.
+[[]]
+
+[[]]
+
 [[]]
 
 [[]]
