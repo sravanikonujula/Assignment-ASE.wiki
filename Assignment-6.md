@@ -7,27 +7,31 @@
 ####a) Spatial Audio
 
 The term spatial is connected especially with electracoustic music to denote the projection and localization of sound sources in physical or virtual space or sound's spatial movement in space.
-[[]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/Spatial%20Audio%20pic.PNG]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/SA2.PNG]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/Screenshot_20170301-211955.png]]
+Action of button Volume Toggle is "ON/OFF"
 
-[[]]
+Clicking on the On the full screen icon displayed as
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/Screenshot_20170301-212016.png]]
+ 
+Clicking on the cardboard icon
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/Screenshot_20170301-212050.png]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/Screenshot_20170301-212123.png]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/Screenshot_20170301-212135.png]]
 
 ####b) Treasure Hunt
 
 The term Treasure Hunt is a game in which players search for hidden objects.
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/T1.jpeg]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/T2.jpeg]]
 
 
 ##Task 2:
