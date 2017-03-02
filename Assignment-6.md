@@ -18,7 +18,7 @@ Apps in Smart Watch
 [[]]
 
 Main page of my app
-Displays Welcome and Button to show to Maps Activity
+Displays Welcome Message and Button to show to Maps Activity
 
 [[]]
 
