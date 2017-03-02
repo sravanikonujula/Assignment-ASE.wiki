@@ -36,19 +36,19 @@ The term Treasure Hunt is a game in which players search for hidden objects.
 
 The Emulator of Smart Watch
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/emulator1.png]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/emulator2.png]]
 
 Apps in Smart Watch
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/Apps.png]]
 
 Main page of my app
 Displays Welcome Message and Button to show to Maps Activity
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/main%20page.png]]
 
 After clicking navigate button it redirects to Maps Activity and shows my location as shown in below
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment6/Documentation/My%20location.png]]
