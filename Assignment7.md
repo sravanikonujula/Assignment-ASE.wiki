@@ -1,2 +1,40 @@
 ### Name: Sravani Konujula
 ### Class id: 46
+
+##LAB-7
+
+### Index page
+
+Running the preview Login page will be displayed with User credentials and after creating login button it will direct to home page and clicking Register page it will direct to Register page
+
+In ionic
+[[]]
+
+In Android
+[[]]
+
+In both
+[[]]
+
+### Register page
+This page will contain username, email, password, Confirm password after entering the details and clicking the create button account will be created and once you are done with your creation and if you click button go back it redirects to login page.
+
+In ionic
+[[]]
+
+In Android
+[[]]
+
+### Home page
+After redirecting into home page web service id image search it will display holder and entering and kind of object in search box it displays the particular images and after clicking it also gives the information as shown below
+
+In ionic
+[[]]
+
+In Android
+[[]]
+
+
+
+
+
