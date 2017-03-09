@@ -43,20 +43,31 @@ In ionic
 In Android
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc5a.PNG]]
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc6.PNG]]
+with details
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc6.PNG]]
+
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc6(a).PNG]]
+
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/doc7.PNG]]
+
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc7(a).PNG]]
+
+### In this mash up if we enter anything in the search box it spells the information and displays the information
+[[]]
+[[]]
 
 Wire frames for the above pages
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/LOGIN%20WF.PNG]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Register%20WF.PNG]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Image%20search%20WF.PNG]]
 
 Test Cases performed Using karma
 
-[[]]
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Testcase1.PNG]]
+
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Karma1.PNG]]
 
 
