@@ -59,7 +59,7 @@ with details
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc7(a).PNG]]
 
-### In this mash up if we enter anything in the search box it spells the information and displays the information
+### In this mash up if we enter anything in the search box it spells the information and displays the information and if you click the logout button it directs to login page
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/MashA1.PNG]]
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/MashA2.PNG]]
