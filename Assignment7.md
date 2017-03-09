@@ -8,13 +8,13 @@
 Running the preview Login page will be displayed with User credentials and after creating login button it will direct to home page and clicking Register page it will direct to Register page
 
 In ionic
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/doc2.PNG]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc1.PNG]]
 
 In Android
-[[]]
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc2a.PNG]]
+[[h]]
 
 In both
 [[]]
@@ -23,11 +23,11 @@ In both
 This page will contain username, email, password, Confirm password after entering the details and clicking the create button account will be created and once you are done with your creation and if you click button go back it redirects to login page.
 
 In ionic
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc3a.PNG]]
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/doc3.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc4.PNG]]
 
 In Android
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc3a.PNG]]
 [[]]
 
 ### Home page
