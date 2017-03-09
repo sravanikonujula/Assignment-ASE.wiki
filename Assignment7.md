@@ -10,7 +10,10 @@ Running the preview Login page will be displayed with User credentials and after
 In ionic
 [[]]
 
+[[]]
+
 In Android
+[[]]
 [[]]
 
 In both
@@ -21,8 +24,10 @@ This page will contain username, email, password, Confirm password after enterin
 
 In ionic
 [[]]
+[[]]
 
 In Android
+[[]]
 [[]]
 
 ### Home page
@@ -34,7 +39,16 @@ In ionic
 In Android
 [[]]
 
+Wire frames for the above pages
+[[]]
 
+[[]]
 
+[[]]
+
+Test Cases performed Using karma
+
+[[]]
+[[]]
 
 
