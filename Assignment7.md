@@ -15,6 +15,7 @@ In ionic
 In Android
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc2a.PNG]]
+
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/doc1a.PNG]]
 
 In both
@@ -25,10 +26,12 @@ This page will contain username, email, password, Confirm password after enterin
 
 In ionic
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/doc3.PNG]]
+
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc4.PNG]]
 
 In Android
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc3a.PNG]]
+
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/doc4a.PNG]]
 
 ### Home page
@@ -39,6 +42,10 @@ In ionic
 
 In Android
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc5a.PNG]]
+
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc6.PNG]]
+
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc6.PNG]]
 
 Wire frames for the above pages
 [[]]
