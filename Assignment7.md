@@ -54,8 +54,10 @@ with details
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Doc7(a).PNG]]
 
 ### In this mash up if we enter anything in the search box it spells the information and displays the information
-[[]]
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/MashA1.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/MashA2.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Mash1.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/Mash2a.PNG]]
 
 Wire frames for the above pages
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment7/Documentation/LOGIN%20WF.PNG]]
