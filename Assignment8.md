@@ -37,10 +37,10 @@ Home Page:
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment8/Document/YS.PNG]]
 
 #### grade
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment8/Document/YSgrade.PNG]]
 
 #### Statistics
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment8/Document/YS%20statics.PNG]]
 
 
 ## 3 Deploying in Android.
