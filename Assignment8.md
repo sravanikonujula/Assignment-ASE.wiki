@@ -36,22 +36,6 @@ Home Page:
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment8/Document/YS.PNG]]
 
-ON login page Yslow
-#### grade
-[[]]
-
-#### Statistics
-[[]]
-
-
-ON Register page Yslow
-#### grade
-[[]]
-
-#### Statistics
-[[]]
-
-ON Home page Yslow
 #### grade
 [[]]
 
