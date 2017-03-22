@@ -33,7 +33,17 @@ Second output:
 
 [[]]
 
+Second REST service:
 
+I have used Uclassify REST services which will analyse the Gender Based on your input. As the output from the above code will return keywords related to the image and this Uclassifier will be analyzing the category whether it is a female or male.
+
+The output from this REST service will be the JSON data and this need to be changed. This can be done by using the additional Plugin " Cross origin resource sharing". We have to enable it and so that we can get the output.
+
+[[]]
+
+Second output screen:
+
+[[]]
 
 
 
