@@ -17,7 +17,7 @@ Using Node.js Express Framework, complete the following tasks.
 
 This REST Service mashup application is a mashup of two API'S they are as follows:
 
-Clarifai API key will takes the input picture URL and classify it according to the topics related to it such as the image is whether related to humans, sports, personality description and so on as below. First, Change the path to the file you want to run and enter the image Address in the placeholder. click on get tags:
+By using the Clarifai API and Classify it takes the image URL and gives the data related to the image such as whether it is relavant to humans, sports, description and so on as below. First, Change the path to the file you want to run and enter the image Address in the placeholder. click on get tags:
 
 Initial page of the Application.
 
