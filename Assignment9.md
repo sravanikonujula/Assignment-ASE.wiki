@@ -19,7 +19,7 @@ This REST Service mashup application is a mashup of two API'S they are as follow
 
 Clarifai API key will takes the input picture URL and classify it according to the topics related to it such as the image is whether related to humans, sports, personality description and so on as below. First, Change the path to the file you want to run and enter the image Address in the placeholder. click on get tags:
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest1.JPG]]
 
 [[]]
 
