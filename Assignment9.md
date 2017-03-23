@@ -47,7 +47,7 @@ The output from this REST service will be the JSON data and this need to be chan
 
 Second output screen:
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M7.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M6.JPG]]
 
 
 
