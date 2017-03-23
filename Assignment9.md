@@ -21,21 +21,21 @@ By using the Clarifai API and Classify it takes the image URL and gives the data
 
 Initial page of the Application it is with placeholder and Get tags button.
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest1.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M1.JPG]]
 
 After giving the URL into the placeholder
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest2.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M2.JPG]]
 
 After clicking the get tags button it will display the image
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest3.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M3.JPG]]
 
 Second output:
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest4.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M4.JPG]]
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest5.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M5.JPG]]
 
 Second REST service:
 
@@ -43,11 +43,11 @@ I have used Uclassify REST services which will analyse the Gender Based on your 
 
 The output from this REST service will be the JSON data and this need to be changed. This can be done by using the additional Plugin " Cross origin resource sharing". We have to enable it and so that we can get the output.
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest7.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M7.JPG]]
 
 Second output screen:
 
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/Rest8.JPG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M7.JPG]]
 
 
 
