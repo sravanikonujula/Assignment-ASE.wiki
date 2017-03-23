@@ -17,9 +17,9 @@ Using Node.js Express Framework, complete the following tasks.
 
 This REST Service mashup application is a mashup of two API'S they are as follows:
 
-By using the Clarifai API and Classify it takes the image URL and gives the data related to the image such as whether it is relavant to humans, sports, facial expresions and so on as below. 
+By using the Clarifai API and Classify it takes the image URL and gives the data related to the image such as whether it is relavant to humans, sports, facial expressions and so on as below. 
 
-Initial page of the Application it is with placeholder and Get tags button.
+Initial page of the Application it is with placeholder and Get Result button.
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M1.JPG]]
 
