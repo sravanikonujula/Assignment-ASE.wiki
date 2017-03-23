@@ -27,7 +27,7 @@ After giving the URL into the placeholder
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M2.JPG]]
 
-After clicking the get tags button it will display the image
+After clicking the get Result button it will display the image
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment%209/Documentation/M3.JPG]]
 
