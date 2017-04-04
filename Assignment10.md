@@ -13,9 +13,9 @@
 ### SignUp page
 [[]]
 
-### After clicking the register button the values will be taken and also displayed in Mlab.
+### By clicking the register button the after providing the values it will be taken and also displayed in Mlab.
 [[]]
-
+### image of values stored in Mlab
 [[]]
 
 ### After clicking the Signin button it navigates to the page where we perform view, delete and update operations.
