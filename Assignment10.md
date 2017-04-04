@@ -26,10 +26,19 @@
 
 ### Delete Operation is performed like copy pasting the ID from the view details in the below block and click the button it deletes the respective details of the Id from both view details and the Mlab database as shown below and it also displays the page with successfully deleted.
 [[]]
+#### 2. Message displayed by the database.
 [[]]
+#### 3. Got deleted from view details.
+[[]]
+#### 4. Also got deleted in Mlab.
 [[]]
 
-### Update Operation is performed like copy pasting the ID from the view details in the below block and gives different details from the previous details it will get updated in  both view details and the Mlab database as shown below and it also displays the page with successfully updated.
+### Update Operation is performed like copy pasting the ID from the view details in the below block and gives different details from the previous details it will get updated in  both view details and the Mlab database as shown below and it also displays the page with successfully registered.
+#### 1. Giving values for the updated form.
 [[]]
+#### 2. Message displayed by the database.
 [[]]
+#### 3. Got updated in view details.
+[[]]
+#### 4. Also got updated in Mlab.
 [[]]
