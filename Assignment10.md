@@ -30,7 +30,7 @@
 #### 2. Message displayed by the database.
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Curd%20delete2.png]]
 #### 3. Got deleted from view details.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/delete1.PNG]]
 #### 4. Also got deleted in Mlab.
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Mlab_Delete.PNG]]
 
