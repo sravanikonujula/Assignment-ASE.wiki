@@ -39,11 +39,9 @@
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/MlabUD.PNG]]
 #### 1. Giving values for the updated form.
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/ud2.PNG]]
-#### 2. Message displayed by the database.
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Curd%20update2.png]]
-#### 3. Got updated in view details.
+#### 2. Got updated in view details.
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/updated%203.PNG]]
-#### 4. Also got updated in Mlab.
+#### 3. Also got updated in Mlab.
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/mlab5.PNG]]
 
 Amazon Instance
