@@ -26,19 +26,21 @@
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Crud2.PNG]]
 
 ### Delete Operation is performed like copy pasting the ID from the view details in the below block and click the button it deletes the respective details of the Id from both view details and the Mlab database as shown below and it also displays the page with successfully deleted.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/delete1.PNG]]
 #### 2. Message displayed by the database.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Curd%20delete2.png]]
 #### 3. Got deleted from view details.
 [[]]
 #### 4. Also got deleted in Mlab.
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Mlab_Delete.PNG]]
 
 ### Update Operation is performed like copy pasting the ID from the view details in the below block and gives different details from the previous details it will get updated in  both view details and the Mlab database as shown below and it also displays the page with successfully registered.
+#### Mlab before updation
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/MlabUD.PNG]]
 #### 1. Giving values for the updated form.
 [[]]
 #### 2. Message displayed by the database.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Curd%20update2.png]]
 #### 3. Got updated in view details.
 [[]]
 #### 4. Also got updated in Mlab.
