@@ -21,10 +21,9 @@
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Mlab1.PNG]]
 
 ### After clicking the Signin button it navigates to the page where we perform view, delete and update operations.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Crud1.PNG]]
 ### clicking on the view details it shows the information given in the Mlab database as shown below.
-[[]]
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Crud2.PNG]]
 
 ### Delete Operation is performed like copy pasting the ID from the view details in the below block and click the button it deletes the respective details of the Id from both view details and the Mlab database as shown below and it also displays the page with successfully deleted.
 [[]]
@@ -33,7 +32,7 @@
 #### 3. Got deleted from view details.
 [[]]
 #### 4. Also got deleted in Mlab.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Mlab_Delete.PNG]]
 
 ### Update Operation is performed like copy pasting the ID from the view details in the below block and gives different details from the previous details it will get updated in  both view details and the Mlab database as shown below and it also displays the page with successfully registered.
 #### 1. Giving values for the updated form.
