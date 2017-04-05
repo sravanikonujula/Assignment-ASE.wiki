@@ -42,3 +42,17 @@
 [[]]
 #### 4. Also got updated in Mlab.
 [[]]
+
+Amazon Instance
+In Node.js
+[[]]
+
+[[]]
+
+In Tomcat
+[[]]
+
+[[]]
+
+Environment ID: e-nasnthmk5m,
+ URL: Sample-env-3.vnx5nbmwwn.us-west-2.elasticbeanstalk.com
