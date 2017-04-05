@@ -51,9 +51,7 @@ Amazon Instance
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/AWS4.PNG]]
 
 ### In Tomcat
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/aws3.PNG]]
-
-[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/aws2.PNG]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/AWS-tomcat.PNG]]
 
 Environment ID: e-ted2mettxx,
  URL: Sample-env-7.vsbkgbuwpr.us-west-2.elasticbeanstalk.com 
