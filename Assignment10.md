@@ -55,5 +55,6 @@ Amazon Instance
 
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/aws2.PNG]]
 
-Environment ID: e-nasnthmk5m,
- URL: Sample-env-3.vnx5nbmwwn.us-west-2.elasticbeanstalk.com
+Environment ID: e-ted2mettxx,
+ URL: Sample-env-7.vsbkgbuwpr.us-west-2.elasticbeanstalk.com 
+After clicking this it is navigating to the sign up page.
