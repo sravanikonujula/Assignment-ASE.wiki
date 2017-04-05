@@ -38,24 +38,24 @@
 #### Mlab before updation
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/MlabUD.PNG]]
 #### 1. Giving values for the updated form.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/ud2.PNG]]
 #### 2. Message displayed by the database.
 [[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Curd%20update2.png]]
 #### 3. Got updated in view details.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/updated%203.PNG]]
 #### 4. Also got updated in Mlab.
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/mlab5.PNG]]
 
 Amazon Instance
 ### In Node.js
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/AWS1.PNG]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/AWS4.PNG]]
 
 ### In Tomcat
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/aws3.PNG]]
 
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/aws2.PNG]]
 
 Environment ID: e-nasnthmk5m,
  URL: Sample-env-3.vnx5nbmwwn.us-west-2.elasticbeanstalk.com
