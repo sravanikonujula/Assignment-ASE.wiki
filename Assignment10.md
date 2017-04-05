@@ -11,12 +11,14 @@
 ### 3.Deploy your application on to Amazon instance and share the URL.
 
 ### SignUp page
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Signup1.PNG]]
+
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Signup2.PNG]]
 
 ### By clicking the register button the after providing the values it will be taken and also displayed in Mlab.
-[[]]
+
 ### image of values stored in Mlab
-[[]]
+[[https://github.com/sravanikonujula/Assignment-ASE/blob/master/Assignment10/Documentation/Mlab1.PNG]]
 
 ### After clicking the Signin button it navigates to the page where we perform view, delete and update operations.
 [[]]
